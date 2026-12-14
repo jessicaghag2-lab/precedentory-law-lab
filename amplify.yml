@@ -1,0 +1,15 @@
+# AWS Amplify build settings — Precedentory Law Lab (static, no build step).
+# The app is plain HTML/CSS/JS in the repository root, so Amplify only has
+# to serve these files as-is. No backend, no environment variables needed.
+version: 1
+frontend:
+  phases:
+    build:
+      commands:
+        - echo "Static site - no build step. Serving repository root as-is."
+  artifacts:
+    baseDirectory: .
+    files:
+      - '**/*'
+  cache:
+    paths: []
